@@ -1,4 +1,4 @@
-# CoT to DAG Pipeline
+# 2. CoT2DAG
 
 这个目录保留两段核心流程：
 
@@ -7,7 +7,7 @@
 
 ## 文件说明
 
-- `split_thought.py`：从 `prediction` 的 `<think>...</think>` 中切分推理片段，生成 `process1.json`。
+- `split_thought.py`：从 `prediction` 的 `<think>...</think>` 或纯文本推理中切分片段，生成 `process1.json`。
 - `build_dag.py`：调用 OpenAI 兼容接口，完成语义合并、直接依赖识别、答案支撑节点识别和候选证明选择，生成 `dag.json`。
 - `visualize_dag.py`：读取 `dag.json`，计算拓扑布局并生成 `dag.html`。
 - `openai_client.py`：OpenAI 兼容客户端配置。
@@ -28,22 +28,23 @@
 
 ## 运行完整流程
 
-在本目录的上一级目录执行：
+在仓库根目录打开 PowerShell，将 `candidates.jsonl` 换成整理后的候选路径文件。
 
 ```powershell
-pip install -r cot2dag_pipeline/requirements.txt
+python -m pip install -r 02_dag_conversion/requirements.txt
 
-python cot2dag_pipeline/split_thought.py <input.jsonl> <output_dir>
-python cot2dag_pipeline/build_dag.py <output_dir>
-python cot2dag_pipeline/visualize_dag.py <output_dir>/dag.json <output_dir>/dag.html
+New-Item -ItemType Directory -Force -Path dag-output | Out-Null
+python 02_dag_conversion/split_thought.py candidates.jsonl dag-output
+python 02_dag_conversion/build_dag.py dag-output
+python 02_dag_conversion/visualize_dag.py dag-output/dag.json dag-output/dag.html
 ```
 
 输出文件：
 
 ```text
-<output_dir>/process1.json  # 切分后的 CoT
-<output_dir>/dag.json       # 推理 DAG
-<output_dir>/dag.html       # DAG 可视化
+dag-output/process1.json  # 切分后的 CoT，JSONL
+dag-output/dag.json       # 含 reasoning_dag 的 JSONL
+dag-output/dag.html       # 第一条 DAG 的可视化
 ```
 
 ## LLM 配置
@@ -59,5 +60,5 @@ $env:OPENAI_MODEL = "qwen3.8:latest"
 如果只需要查看已有 `dag.json`，可直接运行可视化步骤，不需要调用模型：
 
 ```powershell
-python cot2dag_pipeline/visualize_dag.py <existing_dag.json> <dag.html>
+python 02_dag_conversion/visualize_dag.py dag-output/dag.json dag-output/dag.html
 ```
