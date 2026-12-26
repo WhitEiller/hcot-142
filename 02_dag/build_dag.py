@@ -5,7 +5,6 @@ import time
 from collections import defaultdict
 from pathlib import Path
 
-from openai_client import OPENAI_MODEL, client
 
 
 GRAPH_INDUCTION_PROMPT = """Given a mathematical problem and a sequence of preliminary reasoning fragments, construct a semantically consolidated directed acyclic reasoning graph.
@@ -328,6 +327,8 @@ def validate_path_selection(payload, candidates):
 
 
 def call_llm(prompt, attempts=3):
+    from openai_client import OPENAI_MODEL, client
+
     last_error = None
     for attempt in range(attempts):
         try:
