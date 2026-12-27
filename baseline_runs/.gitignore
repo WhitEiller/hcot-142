@@ -1,4 +1,6 @@
 __pycache__/
+graph_methods/**/__pycache__/
+graph_methods/**/*.pyc
 mi-distillation/official/
 mi-distillation/models/
 mi-distillation/rerun/

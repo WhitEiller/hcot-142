@@ -10,4 +10,8 @@
    EntailmentBank Task 2 测试集 340 条。使用替代模型与简化评分。
    历史脚本的解析和评分存在偏差，结果仅供调试，不用于论文指标对比。
 
+3. 图构建基线
+   代码和固定源码快照位于 baseline_runs/graph_methods/，包含 LCoT2Tree、Mapping the Minds 和 CoT2Graph。
+   统一适配器和复现说明见 baseline_runs/graph_methods/README.md。
+
 复跑说明和指标定义见 baseline_runs/README.md。

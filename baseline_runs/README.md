@@ -1,5 +1,9 @@
 # 两篇论文的复现记录
 
+## 图构建基线
+
+`graph_methods/` contains the pinned source snapshots and project adapters for `LCoT2Tree`, `Mapping the Minds`, and `CoT2Graph`. The adapter returns comparable `nodes` and `edges` records for the graph-size experiments. It does not include model weights, datasets, or credentials.
+
 在本目录运行 `python check_results.py`，只用 Python 标准库即可从逐题记录复算两组实验的汇总值。检查结果一致性不代表论文方法已经验证。
 
 ## [MI-Distillation](https://arxiv.org/abs/2608.29623)

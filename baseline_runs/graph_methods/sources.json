@@ -1,0 +1,17 @@
+{
+  "LCoT2Tree": {
+    "repository": "https://github.com/GangweiJiang/LCoT2Tree",
+    "commit": "0681bc5b83008ea7d492deec5cea524692825a0f",
+    "path": "vendor/LCoT2Tree"
+  },
+  "Mapping the Minds": {
+    "repository": "https://github.com/Eric2i/LLM-MindMap",
+    "commit": "f8bc8e7ee04a216e8de58c6ba3be8bab3443a806",
+    "path": "vendor/LLM-MindMap"
+  },
+  "CoT2Graph": {
+    "repository": "https://github.com/BanfiTommasoFelice/LLM-StructReasoning-EMNLP26",
+    "commit": "183942d79fb6b7f166ae71dc1fc97154d9d0ad19",
+    "path": "vendor/LLM-StructReasoning-EMNLP26"
+  }
+}
