@@ -1,0 +1,18 @@
+{
+  "select2reason_openr1_10k": {
+    "file_name": "selected_10k.jsonl",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "problem",
+      "response": "solution"
+    }
+  },
+  "select2reason_openr1_eval": {
+    "file_name": "shared_eval.jsonl",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "problem",
+      "response": "solution"
+    }
+  }
+}

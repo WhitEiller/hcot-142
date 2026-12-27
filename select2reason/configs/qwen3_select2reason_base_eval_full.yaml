@@ -1,0 +1,20 @@
+model_name_or_path: /mnt/HDD0/home/yh24/models/Qwen3-4B-Base
+trust_remote_code: true
+
+stage: sft
+do_train: false
+do_eval: true
+finetuning_type: full
+
+eval_dataset: select2reason_qwen3_eval
+dataset_dir: /mnt/HDD0/home/yh24/hcot/baseline/select2reason/outputs/qwen3_full
+template: qwen3_nothink
+cutoff_len: 4096
+train_on_prompt: false
+preprocessing_num_workers: 1
+dataloader_num_workers: 0
+
+output_dir: /mnt/HDD0/home/yh24/hcot/baseline/select2reason/outputs/qwen3_full/eval_base
+per_device_eval_batch_size: 1
+bf16: true
+report_to: none

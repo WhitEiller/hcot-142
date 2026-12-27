@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "select2reason-reproduction"
+version = "0.1.0"
+description = "Direct-rollout reproduction of Select2Reason data selection"
+requires-python = ">=3.10"
+
+[project.scripts]
+select2reason = "select2reason.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["select2reason*"]

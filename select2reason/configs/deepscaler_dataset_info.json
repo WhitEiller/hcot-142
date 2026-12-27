@@ -1,0 +1,12 @@
+{
+  "deepscaler_train": {
+    "file_name": "deepscaler_train.jsonl",
+    "formatting": "alpaca",
+    "columns": {"prompt": "problem", "response": "solution"}
+  },
+  "deepscaler_eval": {
+    "file_name": "deepscaler_eval.jsonl",
+    "formatting": "alpaca",
+    "columns": {"prompt": "problem", "response": "solution"}
+  }
+}

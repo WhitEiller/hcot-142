@@ -1,0 +1,55 @@
+model_name_or_path: /mnt/HDD0/home/yh24/models/Qwen3-4B-Base
+adapter_name_or_path: /mnt/HDD0/home/yh24/hcot/baseline/select2reason/outputs/qwen3_openr1_25k_select10k/train_10k
+trust_remote_code: true
+quantization_bit: 4
+quantization_method: bitsandbytes
+quantization_type: nf4
+double_quantization: true
+upcast_layernorm: true
+
+stage: sft
+do_train: true
+do_eval: true
+finetuning_type: lora
+create_new_adapter: false
+lora_rank: 8
+lora_alpha: 16
+lora_dropout: 0.0
+lora_target: q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj
+use_unsloth: false
+
+dataset: compressed_select2reason_train
+eval_dataset: compressed_select2reason_eval
+dataset_dir: /mnt/HDD0/home/yh24/hcot/compressed_select2reason_sft
+template: qwen3_nothink
+cutoff_len: 4096
+train_on_prompt: false
+packing: false
+preprocessing_num_workers: 4
+dataloader_num_workers: 0
+overwrite_cache: true
+
+output_dir: /mnt/HDD0/home/yh24/hcot/baseline/select2reason/outputs/qwen3_openr1_25k_select10k/train_compressed_continue
+logging_steps: 20
+save_strategy: steps
+save_steps: 500
+save_total_limit: 3
+eval_strategy: steps
+eval_steps: 500
+overwrite_output_dir: false
+plot_loss: true
+report_to: none
+
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 4
+learning_rate: 1.0e-5
+num_train_epochs: 1.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.05
+weight_decay: 0.0
+optim: adamw_8bit
+bf16: true
+gradient_checkpointing: true
+seed: 3407
+data_seed: 3407

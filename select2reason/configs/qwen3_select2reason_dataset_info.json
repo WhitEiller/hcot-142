@@ -1,0 +1,26 @@
+{
+  "select2reason_qwen3_top10": {
+    "file_name": "selected_top10.jsonl",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "problem",
+      "response": "solution"
+    }
+  },
+  "select2reason_qwen3_full": {
+    "file_name": "full_train.jsonl",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "problem",
+      "response": "solution"
+    }
+  },
+  "select2reason_qwen3_eval": {
+    "file_name": "shared_eval.jsonl",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "problem",
+      "response": "solution"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "select2reason_top10": {
+    "file_name": "select2reason_top10.jsonl",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "problem",
+      "response": "solution"
+    }
+  }
+}
+
