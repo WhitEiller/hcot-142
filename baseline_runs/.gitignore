@@ -1,0 +1,9 @@
+__pycache__/
+mi-distillation/official/
+mi-distillation/models/
+mi-distillation/rerun/
+mi-distillation/*.lock
+mi-distillation/*.parquet
+mi-distillation/test.jsonl
+receval/task2_test.jsonl
+receval/rerun.json

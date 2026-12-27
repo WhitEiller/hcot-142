@@ -1,0 +1,501 @@
+﻿unique_id,level,subject,mi_run1,mi_run2,mi_run3,mi_run4,random_run1,random_run2,random_run3,random_run4,baseline_run1,baseline_run2,baseline_run3,baseline_run4
+test/precalculus/807.json,2,Precalculus,0,0,0,1,0,0,0,1,0,1,0,0
+test/intermediate_algebra/1994.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/2584.json,3,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/number_theory/572.json,3,Number Theory,1,1,1,1,0,1,1,1,1,1,1,1
+test/algebra/1349.json,2,Algebra,1,0,0,0,0,0,0,0,0,1,0,0
+test/prealgebra/1622.json,2,Prealgebra,0,1,1,1,0,0,0,0,1,1,1,1
+test/number_theory/515.json,3,Number Theory,0,0,1,1,1,0,0,0,0,1,0,0
+test/precalculus/927.json,4,Precalculus,0,0,0,0,0,0,1,0,0,1,0,0
+test/algebra/2036.json,3,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/prealgebra/1139.json,5,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/1032.json,3,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1197.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/737.json,5,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/248.json,2,Geometry,1,1,1,0,1,1,1,1,1,1,1,1
+test/precalculus/1303.json,1,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/990.json,5,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/134.json,1,Intermediate Algebra,0,1,0,0,1,0,0,0,0,1,1,0
+test/precalculus/1199.json,4,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/434.json,1,Geometry,0,0,0,0,0,0,1,0,0,0,0,0
+test/intermediate_algebra/1000.json,3,Intermediate Algebra,0,0,0,0,0,0,0,0,1,0,0,0
+test/algebra/1098.json,3,Algebra,1,1,1,0,1,1,1,1,0,1,1,0
+test/intermediate_algebra/607.json,3,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/1837.json,5,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/2193.json,5,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/algebra/2427.json,5,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1388.json,5,Intermediate Algebra,0,0,0,0,1,0,1,0,0,1,1,0
+test/counting_and_probability/525.json,5,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1840.json,2,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/779.json,2,Precalculus,1,1,0,0,1,1,1,1,0,1,0,0
+test/counting_and_probability/666.json,2,Counting & Probability,0,1,0,0,1,1,0,0,0,0,1,0
+test/number_theory/864.json,3,Number Theory,1,0,1,1,0,0,0,0,0,1,1,1
+test/prealgebra/1302.json,4,Prealgebra,0,0,0,0,0,1,0,0,1,0,0,1
+test/counting_and_probability/134.json,4,Counting & Probability,1,0,0,0,0,0,1,1,0,1,1,1
+test/algebra/1072.json,4,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/counting_and_probability/119.json,4,Counting & Probability,1,0,0,0,0,1,1,1,1,0,1,1
+test/number_theory/627.json,2,Number Theory,1,0,0,0,1,0,1,0,0,0,1,1
+test/intermediate_algebra/428.json,2,Intermediate Algebra,0,0,0,0,1,0,0,0,0,0,0,0
+test/geometry/967.json,3,Geometry,1,0,0,0,0,0,0,1,0,0,0,1
+test/algebra/24.json,1,Algebra,1,1,0,1,1,0,0,0,1,1,0,0
+test/number_theory/45.json,3,Number Theory,0,0,0,0,0,0,1,0,0,1,0,0
+test/prealgebra/930.json,2,Prealgebra,1,1,1,0,1,1,1,0,1,1,0,1
+test/geometry/627.json,4,Geometry,0,0,0,0,0,0,0,0,0,0,0,1
+test/algebra/2214.json,2,Algebra,1,1,1,1,1,1,1,0,1,1,1,1
+test/intermediate_algebra/1454.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1558.json,5,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/178.json,3,Geometry,1,0,1,0,1,1,1,1,1,1,0,1
+test/precalculus/285.json,2,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/305.json,5,Algebra,1,0,1,0,1,0,1,1,0,0,1,1
+test/algebra/1265.json,2,Algebra,0,1,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1388.json,4,Prealgebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/number_theory/1055.json,5,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1217.json,2,Intermediate Algebra,1,0,1,1,0,0,0,0,0,0,0,1
+test/prealgebra/951.json,5,Prealgebra,0,1,0,0,0,0,0,0,0,0,0,1
+test/precalculus/1105.json,2,Precalculus,0,0,0,0,1,0,1,1,1,0,0,0
+test/prealgebra/572.json,2,Prealgebra,0,0,0,1,1,0,1,0,0,1,0,1
+test/algebra/187.json,4,Algebra,1,1,0,0,0,1,0,0,0,0,0,1
+test/algebra/769.json,3,Algebra,1,1,1,1,0,1,1,0,0,1,1,1
+test/intermediate_algebra/1168.json,2,Intermediate Algebra,1,1,1,1,1,1,0,1,1,1,1,1
+test/algebra/722.json,1,Algebra,0,0,1,0,0,0,1,1,1,1,1,1
+test/prealgebra/1247.json,2,Prealgebra,0,1,0,0,0,0,0,0,0,0,1,0
+test/intermediate_algebra/956.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1247.json,3,Intermediate Algebra,1,1,1,0,0,0,1,0,1,1,0,1
+test/precalculus/675.json,5,Precalculus,0,0,0,0,0,0,0,0,0,0,0,1
+test/intermediate_algebra/279.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/1146.json,4,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1747.json,1,Prealgebra,1,0,1,1,1,1,1,1,1,1,1,1
+test/algebra/2046.json,3,Algebra,0,0,0,0,0,1,0,0,1,0,1,0
+test/prealgebra/1233.json,4,Prealgebra,1,0,1,0,0,1,1,1,0,0,0,1
+test/precalculus/1313.json,4,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/207.json,4,Intermediate Algebra,0,0,0,0,0,0,0,1,0,1,0,0
+test/number_theory/46.json,2,Number Theory,1,1,1,0,1,0,1,0,1,0,0,0
+test/number_theory/516.json,4,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/456.json,2,Geometry,0,1,1,1,1,1,1,0,0,1,1,1
+test/algebra/2253.json,4,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/precalculus/24313.json,2,Precalculus,0,0,1,1,1,0,0,0,0,0,0,1
+test/counting_and_probability/1114.json,4,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/623.json,2,Intermediate Algebra,0,0,1,1,0,1,1,0,0,0,1,0
+test/algebra/1004.json,1,Algebra,0,1,1,1,1,1,1,1,1,1,1,1
+test/intermediate_algebra/47.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/192.json,1,Prealgebra,1,1,1,1,1,0,1,0,1,1,1,1
+test/intermediate_algebra/1849.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/1035.json,3,Algebra,1,0,0,1,0,1,0,0,0,0,0,0
+test/algebra/2700.json,5,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/2046.json,2,Intermediate Algebra,0,0,0,0,1,0,0,0,1,0,0,1
+test/algebra/893.json,4,Algebra,0,0,0,0,0,0,1,0,0,0,0,0
+test/geometry/353.json,4,Geometry,0,1,0,1,0,1,0,0,1,0,0,0
+test/prealgebra/307.json,1,Prealgebra,0,1,1,1,1,0,1,1,1,1,1,1
+test/algebra/567.json,1,Algebra,1,1,1,1,1,1,0,0,1,1,1,0
+test/algebra/892.json,5,Algebra,1,0,1,0,0,1,0,0,0,0,0,0
+test/number_theory/357.json,4,Number Theory,0,0,0,0,0,0,1,0,0,0,0,0
+test/prealgebra/1761.json,3,Prealgebra,0,0,0,0,0,0,0,0,0,0,1,0
+test/algebra/2023.json,3,Algebra,1,0,0,0,0,0,0,1,1,1,0,0
+test/counting_and_probability/377.json,4,Counting & Probability,0,0,1,0,0,1,0,0,0,0,1,0
+test/algebra/873.json,4,Algebra,1,1,1,1,1,1,1,1,1,1,1,0
+test/prealgebra/1646.json,5,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/34.json,2,Precalculus,1,1,1,1,1,1,1,1,1,0,1,1
+test/intermediate_algebra/662.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/105.json,1,Prealgebra,0,1,0,1,0,0,0,0,1,0,0,0
+test/prealgebra/1924.json,2,Prealgebra,1,1,1,1,0,1,1,1,1,1,0,0
+test/precalculus/1300.json,3,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/183.json,5,Geometry,0,0,1,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/582.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/431.json,1,Intermediate Algebra,1,0,1,1,1,1,1,1,1,1,1,1
+test/intermediate_algebra/558.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/362.json,4,Intermediate Algebra,0,0,0,0,0,0,0,1,1,0,0,0
+test/prealgebra/1804.json,3,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/515.json,2,Intermediate Algebra,0,1,1,1,1,1,1,1,1,1,1,0
+test/number_theory/914.json,2,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/894.json,3,Intermediate Algebra,0,0,0,0,0,0,0,1,0,0,0,0
+test/precalculus/44.json,5,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/345.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/counting_and_probability/23957.json,3,Counting & Probability,1,1,1,1,1,1,1,1,0,1,1,1
+test/algebra/2058.json,4,Algebra,1,0,1,1,0,1,0,0,1,1,0,0
+test/algebra/2593.json,2,Algebra,0,0,0,0,0,0,0,0,0,0,1,0
+test/intermediate_algebra/1898.json,3,Intermediate Algebra,1,0,0,1,0,1,0,1,1,0,0,1
+test/counting_and_probability/1060.json,2,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/2157.json,2,Algebra,1,1,0,1,0,1,0,1,1,1,0,1
+test/algebra/2251.json,2,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/intermediate_algebra/232.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1733.json,3,Prealgebra,0,0,0,0,0,0,1,0,0,0,0,1
+test/intermediate_algebra/128.json,2,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/505.json,2,Prealgebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/algebra/1332.json,3,Algebra,1,0,1,1,1,1,1,1,1,1,0,1
+test/geometry/283.json,4,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/972.json,4,Algebra,1,0,0,1,1,0,1,1,1,0,0,1
+test/algebra/2232.json,4,Algebra,1,0,1,0,0,0,1,0,0,0,0,0
+test/intermediate_algebra/1063.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/847.json,3,Number Theory,1,1,1,0,1,1,1,1,1,1,1,1
+test/algebra/661.json,3,Algebra,0,1,0,1,1,0,1,0,0,0,1,0
+test/geometry/1140.json,5,Geometry,0,0,0,0,0,0,0,0,0,0,1,0
+test/number_theory/753.json,4,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/246.json,4,Algebra,0,1,0,1,1,1,1,1,0,1,1,1
+test/prealgebra/1686.json,3,Prealgebra,0,0,1,0,0,0,1,0,1,1,1,0
+test/prealgebra/1807.json,3,Prealgebra,0,0,0,0,0,0,1,0,0,0,0,0
+test/intermediate_algebra/1126.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1297.json,5,Prealgebra,1,0,0,1,0,1,1,0,1,1,1,1
+test/intermediate_algebra/2022.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,1,0
+test/number_theory/1257.json,4,Number Theory,1,0,1,1,0,0,0,1,1,1,0,0
+test/counting_and_probability/430.json,4,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1151.json,3,Intermediate Algebra,1,1,0,0,0,0,0,1,0,1,0,0
+test/number_theory/156.json,4,Number Theory,0,0,1,0,0,0,0,0,0,0,0,0
+test/number_theory/612.json,1,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/counting_and_probability/159.json,5,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/477.json,3,Precalculus,0,1,1,1,0,1,1,1,1,1,1,0
+test/precalculus/43.json,1,Precalculus,0,0,1,0,1,1,0,0,0,1,1,1
+test/intermediate_algebra/1408.json,5,Intermediate Algebra,0,0,0,0,0,1,0,0,0,0,0,0
+test/algebra/1519.json,3,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/intermediate_algebra/966.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/988.json,1,Algebra,1,1,1,1,1,0,1,0,1,1,0,0
+test/number_theory/931.json,2,Number Theory,0,0,0,0,0,0,0,0,1,0,0,0
+test/intermediate_algebra/964.json,5,Intermediate Algebra,0,0,1,1,0,0,0,0,0,1,0,0
+test/precalculus/986.json,5,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/172.json,5,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/counting_and_probability/230.json,4,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/880.json,5,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/counting_and_probability/803.json,4,Counting & Probability,1,1,0,1,0,0,1,1,1,1,1,0
+test/precalculus/117.json,3,Precalculus,0,0,0,0,0,0,0,0,0,0,1,0
+test/intermediate_algebra/1410.json,2,Intermediate Algebra,1,1,0,0,0,0,0,0,0,0,0,1
+test/algebra/2570.json,4,Algebra,0,0,0,1,0,0,0,0,0,0,0,0
+test/algebra/621.json,4,Algebra,0,1,0,0,0,0,0,0,1,0,0,1
+test/number_theory/521.json,2,Number Theory,1,1,1,1,1,1,1,1,0,0,1,0
+test/algebra/1255.json,2,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/prealgebra/1655.json,5,Prealgebra,1,0,1,0,0,1,0,0,1,0,0,1
+test/algebra/2517.json,5,Algebra,0,0,0,0,1,0,0,0,0,0,0,0
+test/precalculus/697.json,2,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1356.json,4,Prealgebra,1,0,0,0,0,0,1,0,1,0,0,0
+test/prealgebra/1003.json,5,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/478.json,1,Algebra,0,1,1,1,1,1,1,0,1,1,1,1
+test/counting_and_probability/181.json,5,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/802.json,2,Geometry,1,1,0,0,1,0,0,0,0,0,0,1
+test/algebra/297.json,5,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1272.json,1,Prealgebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/algebra/841.json,1,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/algebra/686.json,5,Algebra,0,0,0,1,0,0,0,0,0,0,0,0
+test/algebra/351.json,3,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/intermediate_algebra/991.json,2,Intermediate Algebra,0,1,0,0,0,0,0,0,0,1,0,0
+test/number_theory/598.json,3,Number Theory,0,0,1,1,1,0,0,0,1,1,0,1
+test/geometry/65.json,3,Geometry,1,0,0,0,0,0,0,0,0,0,1,0
+test/prealgebra/1113.json,2,Prealgebra,0,1,0,0,0,0,0,1,0,0,1,1
+test/precalculus/659.json,4,Precalculus,1,1,0,0,1,1,0,0,1,0,0,0
+test/prealgebra/1908.json,3,Prealgebra,0,0,0,1,0,0,0,0,0,0,0,0
+test/algebra/1275.json,3,Algebra,0,1,1,1,0,0,0,1,1,0,0,0
+test/prealgebra/1922.json,2,Prealgebra,1,1,0,1,1,1,1,1,0,1,1,0
+test/algebra/1082.json,4,Algebra,0,0,1,1,0,0,1,0,0,1,1,0
+test/intermediate_algebra/183.json,5,Intermediate Algebra,0,0,1,0,0,0,0,0,0,0,0,0
+test/algebra/1214.json,1,Algebra,1,1,1,1,0,1,1,1,1,1,1,1
+test/number_theory/978.json,4,Number Theory,0,0,0,0,0,0,0,1,1,0,0,0
+test/algebra/2199.json,1,Algebra,0,0,0,1,0,1,1,1,1,0,1,1
+test/algebra/733.json,5,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/702.json,5,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/counting_and_probability/51.json,5,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/109.json,2,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/geometry/221.json,3,Geometry,1,1,0,0,0,0,0,1,0,0,0,1
+test/intermediate_algebra/1422.json,3,Intermediate Algebra,0,1,0,1,1,0,0,0,0,0,1,1
+test/intermediate_algebra/2196.json,5,Intermediate Algebra,0,1,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/591.json,4,Intermediate Algebra,0,0,0,1,0,0,0,0,0,0,0,0
+test/algebra/1937.json,1,Algebra,1,0,0,0,1,1,1,0,0,0,0,0
+test/number_theory/838.json,5,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/counting_and_probability/508.json,3,Counting & Probability,1,0,0,1,0,0,1,1,1,0,1,1
+test/prealgebra/1907.json,2,Prealgebra,0,0,1,0,1,0,0,0,1,1,1,1
+test/prealgebra/2086.json,4,Prealgebra,0,0,0,0,0,0,0,0,1,0,0,0
+test/number_theory/149.json,4,Number Theory,0,0,1,0,0,0,0,0,1,0,0,0
+test/algebra/291.json,5,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1555.json,3,Intermediate Algebra,0,0,1,1,0,1,0,0,0,0,0,1
+test/intermediate_algebra/1510.json,5,Intermediate Algebra,0,0,0,0,0,0,1,0,0,0,0,0
+test/precalculus/263.json,3,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/541.json,2,Precalculus,0,1,0,0,1,0,0,1,0,0,1,1
+test/counting_and_probability/389.json,2,Counting & Probability,0,1,0,0,0,0,0,1,0,0,0,0
+test/number_theory/1201.json,3,Number Theory,0,1,0,0,0,1,0,1,1,1,1,0
+test/number_theory/234.json,2,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/378.json,4,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1555.json,2,Prealgebra,0,1,0,0,1,1,1,1,0,1,0,0
+test/algebra/2102.json,3,Algebra,1,1,1,1,1,1,1,0,1,1,1,1
+test/intermediate_algebra/102.json,4,Intermediate Algebra,0,0,0,0,1,0,0,0,1,0,0,0
+test/counting_and_probability/765.json,5,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/907.json,4,Algebra,0,1,0,0,0,0,0,0,0,1,0,1
+test/prealgebra/1436.json,4,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/417.json,4,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/864.json,2,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/counting_and_probability/282.json,4,Counting & Probability,0,0,0,0,0,0,1,0,0,0,0,0
+test/prealgebra/1961.json,5,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/89.json,3,Number Theory,0,1,0,0,0,0,0,0,0,0,0,0
+test/geometry/547.json,4,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/183.json,3,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/190.json,4,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/2159.json,3,Algebra,0,0,0,0,0,0,0,1,1,0,1,1
+test/counting_and_probability/71.json,3,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/819.json,3,Precalculus,1,0,0,1,0,0,0,1,1,1,1,0
+test/precalculus/1056.json,4,Precalculus,0,0,0,0,0,1,0,0,0,1,0,0
+test/prealgebra/2057.json,4,Prealgebra,0,0,0,0,0,0,0,0,1,0,0,0
+test/intermediate_algebra/986.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/1578.json,4,Algebra,0,0,0,0,0,0,0,1,0,0,0,1
+test/intermediate_algebra/1354.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/441.json,2,Precalculus,0,1,0,0,0,0,0,0,0,1,0,1
+test/intermediate_algebra/1837.json,3,Intermediate Algebra,0,0,1,0,0,0,1,1,0,1,0,0
+test/prealgebra/153.json,4,Prealgebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/precalculus/989.json,4,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/337.json,1,Intermediate Algebra,0,0,0,0,0,0,1,0,0,1,0,0
+test/algebra/975.json,5,Algebra,1,0,1,0,1,0,0,1,1,0,1,0
+test/geometry/229.json,5,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/874.json,4,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/1143.json,5,Algebra,0,0,0,0,1,0,0,0,0,0,0,0
+test/algebra/2626.json,5,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/254.json,2,Geometry,0,1,0,1,1,1,1,1,1,0,0,0
+test/prealgebra/1251.json,5,Prealgebra,0,0,0,0,0,0,1,0,0,0,0,1
+test/intermediate_algebra/1210.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/1787.json,2,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1123.json,3,Intermediate Algebra,0,0,1,0,0,1,1,1,1,0,0,1
+test/precalculus/920.json,4,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/1065.json,4,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/1934.json,4,Algebra,0,1,0,0,0,0,0,0,1,0,0,1
+test/counting_and_probability/894.json,5,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/2064.json,5,Algebra,0,0,0,0,0,1,0,0,1,0,0,0
+test/prealgebra/1458.json,3,Prealgebra,1,1,1,1,1,1,1,1,0,1,1,1
+test/counting_and_probability/1009.json,5,Counting & Probability,0,0,0,0,0,0,0,1,0,0,0,0
+test/precalculus/452.json,2,Precalculus,0,0,0,1,0,1,0,0,1,1,0,1
+test/prealgebra/1995.json,3,Prealgebra,1,0,0,0,0,1,0,0,0,0,0,0
+test/geometry/473.json,4,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/694.json,3,Algebra,1,1,0,1,0,1,1,1,1,1,1,1
+test/intermediate_algebra/149.json,1,Intermediate Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/precalculus/580.json,3,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/347.json,3,Geometry,0,0,0,0,0,0,0,0,1,0,0,0
+test/prealgebra/1317.json,1,Prealgebra,1,1,1,1,0,0,1,1,0,1,1,1
+test/geometry/483.json,4,Geometry,1,1,1,0,0,1,1,1,1,1,1,0
+test/geometry/826.json,5,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/524.json,2,Algebra,1,1,1,0,0,1,1,1,1,1,1,1
+test/prealgebra/1742.json,3,Prealgebra,1,0,1,1,1,1,0,1,1,1,1,0
+test/geometry/226.json,1,Geometry,1,0,0,0,1,1,1,1,1,0,1,1
+test/number_theory/466.json,1,Number Theory,0,1,1,1,1,1,1,1,0,1,1,1
+test/counting_and_probability/913.json,3,Counting & Probability,0,0,0,0,1,1,0,1,0,0,1,0
+test/algebra/2551.json,1,Algebra,0,1,0,1,1,0,1,0,0,0,0,1
+test/number_theory/634.json,4,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/533.json,4,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/993.json,4,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,1
+test/geometry/686.json,5,Geometry,0,0,0,0,0,0,1,0,0,0,0,0
+test/algebra/346.json,2,Algebra,1,1,1,0,1,1,1,1,1,0,1,1
+test/algebra/1282.json,5,Algebra,0,0,0,0,0,0,0,0,1,0,0,0
+test/prealgebra/1834.json,4,Prealgebra,1,1,0,1,1,0,0,1,1,0,1,1
+test/number_theory/691.json,3,Number Theory,0,0,0,0,0,0,1,0,1,0,0,1
+test/prealgebra/1512.json,5,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/1287.json,4,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/260.json,4,Prealgebra,0,0,0,0,0,0,0,0,0,1,0,0
+test/algebra/1184.json,4,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1787.json,3,Prealgebra,1,1,0,0,1,0,1,1,0,0,1,1
+test/precalculus/768.json,5,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1411.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/960.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/631.json,5,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/1172.json,5,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1300.json,3,Intermediate Algebra,0,1,0,0,0,1,1,1,1,1,0,0
+test/algebra/634.json,3,Algebra,1,1,0,0,0,0,0,0,0,1,0,0
+test/counting_and_probability/25149.json,4,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/90.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/2486.json,5,Algebra,0,0,0,0,1,0,0,0,0,0,0,0
+test/number_theory/488.json,4,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/1201.json,3,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/754.json,2,Intermediate Algebra,0,0,0,0,0,0,0,1,0,0,0,0
+test/number_theory/1172.json,4,Number Theory,0,0,0,1,0,0,0,0,0,1,0,0
+test/precalculus/881.json,4,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/1097.json,4,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/counting_and_probability/339.json,4,Counting & Probability,1,1,0,0,0,1,0,0,0,1,0,0
+test/prealgebra/1044.json,5,Prealgebra,0,0,0,0,0,0,0,0,0,0,1,0
+test/prealgebra/465.json,4,Prealgebra,0,0,1,0,0,0,0,0,0,0,0,0
+test/geometry/965.json,5,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/446.json,3,Intermediate Algebra,1,0,0,0,1,1,1,1,1,0,1,0
+test/algebra/2257.json,4,Algebra,1,0,1,1,1,1,1,1,1,0,1,1
+test/intermediate_algebra/1544.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/695.json,2,Precalculus,0,1,1,1,1,0,0,0,0,0,1,1
+test/geometry/711.json,5,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/203.json,3,Number Theory,0,0,0,0,0,0,0,0,1,0,0,0
+test/algebra/1842.json,2,Algebra,1,1,1,0,1,1,1,0,1,0,1,0
+test/number_theory/911.json,4,Number Theory,0,0,0,0,0,1,0,0,1,1,0,1
+test/intermediate_algebra/1714.json,1,Intermediate Algebra,1,0,1,1,1,0,1,1,1,1,1,1
+test/prealgebra/1423.json,5,Prealgebra,1,0,0,0,0,0,1,0,0,0,0,0
+test/geometry/1108.json,2,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/791.json,4,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/276.json,2,Algebra,0,0,0,0,0,1,0,0,1,0,1,0
+test/intermediate_algebra/2152.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,1,0,0
+test/algebra/2735.json,2,Algebra,1,1,1,1,0,1,1,1,1,1,1,1
+test/algebra/425.json,3,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/geometry/947.json,5,Geometry,1,0,0,0,1,0,1,1,0,0,0,0
+test/prealgebra/954.json,5,Prealgebra,1,1,0,1,0,0,0,0,0,0,0,1
+test/algebra/1936.json,3,Algebra,1,1,1,1,1,1,1,1,0,0,1,1
+test/counting_and_probability/870.json,5,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,1
+test/geometry/465.json,4,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/73.json,2,Geometry,1,1,1,1,0,1,1,1,1,1,1,1
+test/precalculus/742.json,2,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/117.json,5,Intermediate Algebra,1,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/2176.json,5,Algebra,1,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1973.json,4,Prealgebra,1,0,1,1,1,1,1,1,0,0,0,1
+test/counting_and_probability/216.json,5,Counting & Probability,0,0,0,0,0,0,0,0,0,0,1,0
+test/algebra/509.json,5,Algebra,0,0,0,0,0,1,0,0,0,0,0,0
+test/intermediate_algebra/190.json,4,Intermediate Algebra,1,0,0,0,1,0,0,0,0,0,0,0
+test/intermediate_algebra/776.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/1457.json,3,Algebra,1,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/483.json,4,Number Theory,0,1,1,0,0,1,0,1,1,0,1,0
+test/algebra/2592.json,1,Algebra,1,1,1,1,1,0,1,1,1,1,1,1
+test/prealgebra/1730.json,3,Prealgebra,0,1,0,1,1,0,1,0,0,1,1,1
+test/number_theory/368.json,3,Number Theory,1,0,0,0,1,1,0,0,0,1,0,1
+test/intermediate_algebra/1566.json,3,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,1,0
+test/precalculus/801.json,3,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/858.json,4,Algebra,0,0,0,1,0,0,0,0,0,1,0,0
+test/prealgebra/1238.json,3,Prealgebra,1,1,1,0,1,1,1,0,0,0,0,0
+test/counting_and_probability/737.json,2,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1572.json,2,Intermediate Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/algebra/1529.json,3,Algebra,0,1,1,1,1,1,1,1,1,1,1,1
+test/algebra/1338.json,4,Algebra,1,1,1,0,1,0,1,1,0,0,0,0
+test/algebra/1547.json,3,Algebra,0,0,0,0,0,0,0,1,0,1,0,0
+test/counting_and_probability/116.json,2,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/counting_and_probability/238.json,4,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/686.json,2,Number Theory,0,1,1,1,1,1,1,1,1,0,1,1
+test/precalculus/826.json,3,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/1281.json,4,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/counting_and_probability/1014.json,4,Counting & Probability,1,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/529.json,4,Algebra,0,0,0,0,0,0,0,0,1,0,1,0
+test/intermediate_algebra/1166.json,5,Intermediate Algebra,0,0,0,0,0,0,1,0,0,0,0,0
+test/algebra/1078.json,5,Algebra,0,0,0,0,0,0,0,1,0,0,0,0
+test/prealgebra/1353.json,5,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/860.json,2,Intermediate Algebra,0,0,0,0,1,1,0,0,0,0,0,0
+test/intermediate_algebra/1407.json,4,Intermediate Algebra,0,0,0,0,0,1,0,0,0,0,0,0
+test/precalculus/96.json,3,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1405.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/counting_and_probability/14.json,1,Counting & Probability,1,1,1,1,1,1,1,1,1,1,1,1
+test/algebra/251.json,2,Algebra,0,1,1,1,1,1,1,1,1,1,1,1
+test/intermediate_algebra/690.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/820.json,5,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/109.json,4,Number Theory,0,1,0,0,0,0,0,0,1,1,1,1
+test/algebra/1199.json,4,Algebra,0,0,0,1,0,0,0,1,0,0,1,1
+test/geometry/106.json,2,Geometry,1,1,0,1,1,0,1,1,1,1,1,1
+test/prealgebra/1187.json,2,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/1289.json,1,Precalculus,1,1,1,1,1,1,1,1,1,1,1,1
+test/intermediate_algebra/955.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/846.json,2,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/2264.json,5,Algebra,1,0,1,1,1,1,1,1,1,1,1,0
+test/algebra/1303.json,1,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/number_theory/427.json,5,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/538.json,4,Geometry,1,1,0,0,1,0,1,0,1,1,1,1
+test/number_theory/1185.json,3,Number Theory,0,0,0,0,0,0,0,0,0,1,0,1
+test/prealgebra/1743.json,3,Prealgebra,0,0,0,0,0,1,0,1,0,0,0,0
+test/prealgebra/1865.json,4,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1992.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/counting_and_probability/188.json,5,Counting & Probability,1,0,0,0,0,0,0,0,0,0,0,1
+test/intermediate_algebra/1111.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/101.json,4,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1298.json,2,Prealgebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/prealgebra/2066.json,5,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/170.json,3,Algebra,1,1,1,1,1,1,1,0,1,1,1,1
+test/algebra/849.json,1,Algebra,1,1,1,1,1,0,1,0,1,1,1,1
+test/algebra/1031.json,5,Algebra,1,1,1,1,1,1,0,1,1,0,0,1
+test/geometry/795.json,3,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/853.json,5,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/2277.json,5,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/902.json,5,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/518.json,3,Algebra,0,0,1,0,0,1,0,0,0,1,0,0
+test/intermediate_algebra/1791.json,5,Intermediate Algebra,0,0,0,1,0,0,0,0,0,0,0,0
+test/algebra/114.json,1,Algebra,0,0,1,1,0,0,0,0,1,1,0,1
+test/prealgebra/631.json,3,Prealgebra,0,0,0,0,0,0,0,0,0,1,0,0
+test/prealgebra/977.json,2,Prealgebra,1,1,1,1,1,0,1,1,1,1,1,1
+test/prealgebra/1991.json,4,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1784.json,2,Prealgebra,1,0,0,1,1,1,1,1,1,1,1,1
+test/geometry/817.json,5,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1806.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/1291.json,3,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/928.json,4,Number Theory,0,0,0,0,0,0,1,0,1,0,1,1
+test/counting_and_probability/761.json,1,Counting & Probability,1,1,1,1,1,1,0,0,1,0,1,1
+test/prealgebra/1572.json,4,Prealgebra,0,1,1,0,0,0,0,1,1,0,1,0
+test/number_theory/132.json,1,Number Theory,1,1,0,0,1,1,0,0,1,1,1,1
+test/algebra/1960.json,4,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/precalculus/398.json,5,Precalculus,0,0,0,0,1,0,0,0,0,0,0,0
+test/intermediate_algebra/1797.json,4,Intermediate Algebra,0,1,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/65.json,2,Prealgebra,1,0,1,1,0,1,0,0,1,0,0,1
+test/prealgebra/1227.json,3,Prealgebra,0,0,0,0,0,1,1,0,0,0,0,0
+test/intermediate_algebra/2146.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/2680.json,2,Algebra,1,1,1,1,0,0,0,0,1,1,1,1
+test/algebra/2391.json,4,Algebra,1,1,0,0,1,1,0,0,0,1,0,0
+test/number_theory/769.json,5,Number Theory,0,0,0,1,1,1,0,0,0,0,0,1
+test/precalculus/681.json,3,Precalculus,0,0,1,0,0,0,0,0,0,0,0,0
+test/algebra/776.json,5,Algebra,0,1,1,0,0,0,0,0,0,0,0,0
+test/algebra/1796.json,5,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/precalculus/145.json,4,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/625.json,3,Precalculus,1,0,1,1,0,1,1,1,0,1,1,1
+test/precalculus/1202.json,5,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/2015.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/1002.json,5,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/1339.json,5,Algebra,0,1,0,1,1,1,0,0,0,1,1,0
+test/precalculus/1133.json,5,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/843.json,3,Geometry,0,0,0,0,1,1,0,0,0,0,0,0
+test/algebra/2743.json,2,Algebra,0,1,0,1,1,1,1,0,1,1,1,1
+test/intermediate_algebra/121.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1014.json,3,Intermediate Algebra,0,1,1,0,0,0,0,0,0,1,0,0
+test/prealgebra/2019.json,2,Prealgebra,0,1,1,1,1,1,1,0,0,1,1,1
+test/precalculus/499.json,4,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1462.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/410.json,2,Number Theory,0,0,0,0,1,0,0,0,0,0,0,0
+test/prealgebra/1640.json,5,Prealgebra,0,0,0,1,0,0,0,0,0,0,1,0
+test/algebra/2043.json,5,Algebra,0,1,0,1,1,1,0,1,0,0,1,1
+test/counting_and_probability/10.json,4,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/1553.json,3,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/255.json,2,Number Theory,0,1,1,0,0,0,0,0,1,0,1,0
+test/intermediate_algebra/199.json,3,Intermediate Algebra,1,0,0,0,0,1,0,0,1,1,0,0
+test/algebra/2080.json,3,Algebra,1,1,0,1,0,1,1,1,1,1,1,1
+test/prealgebra/2037.json,4,Prealgebra,1,0,1,0,1,1,0,1,1,0,1,1
+test/algebra/1343.json,4,Algebra,1,0,1,1,0,0,0,1,0,1,0,1
+test/algebra/668.json,4,Algebra,0,1,0,1,0,1,0,0,0,1,1,1
+test/counting_and_probability/731.json,5,Counting & Probability,0,0,0,0,0,1,0,0,0,0,0,0
+test/intermediate_algebra/1779.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/2430.json,4,Algebra,0,0,0,0,0,1,0,0,1,0,1,0
+test/prealgebra/996.json,1,Prealgebra,0,0,0,0,0,1,0,0,0,1,0,0
+test/number_theory/1000.json,5,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/2789.json,1,Algebra,1,1,1,1,1,1,1,1,1,1,1,1
+test/number_theory/13.json,5,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/459.json,3,Number Theory,0,0,0,0,1,0,0,1,0,1,0,1
+test/algebra/1814.json,2,Algebra,0,1,1,1,1,1,0,1,0,0,1,1
+test/algebra/2476.json,2,Algebra,0,0,0,0,0,0,0,0,0,1,0,0
+test/precalculus/323.json,5,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/counting_and_probability/190.json,2,Counting & Probability,1,1,1,1,1,1,0,0,1,1,1,1
+test/intermediate_algebra/1102.json,1,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/342.json,1,Number Theory,1,1,1,1,1,1,1,1,1,1,1,1
+test/prealgebra/805.json,3,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/2780.json,5,Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/914.json,4,Prealgebra,0,0,0,1,0,0,0,0,0,0,0,0
+test/algebra/824.json,4,Algebra,0,0,0,1,0,0,0,1,0,1,0,0
+test/number_theory/679.json,2,Number Theory,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/1425.json,2,Algebra,1,1,1,1,1,1,1,1,0,1,1,1
+test/intermediate_algebra/834.json,3,Intermediate Algebra,0,0,1,0,0,0,0,0,1,1,0,0
+test/number_theory/72.json,4,Number Theory,0,1,1,0,0,0,0,0,0,1,0,0
+test/precalculus/703.json,5,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1114.json,2,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/algebra/224.json,4,Algebra,0,0,1,0,1,0,0,1,0,0,1,1
+test/algebra/435.json,3,Algebra,1,0,1,1,1,0,1,1,1,1,1,1
+test/intermediate_algebra/158.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/846.json,3,Prealgebra,1,1,0,1,1,1,1,1,1,1,1,1
+test/algebra/2470.json,1,Algebra,1,0,0,1,0,1,0,1,0,0,1,0
+test/prealgebra/1930.json,5,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/752.json,1,Intermediate Algebra,0,0,0,0,1,0,0,0,1,1,0,0
+test/counting_and_probability/1003.json,5,Counting & Probability,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1252.json,2,Prealgebra,1,1,0,1,0,0,0,1,1,0,0,1
+test/number_theory/22.json,3,Number Theory,0,0,0,0,0,1,0,1,0,0,0,0
+test/intermediate_algebra/1279.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/1128.json,5,Number Theory,0,0,0,0,1,0,1,1,0,0,0,0
+test/precalculus/1252.json,2,Precalculus,1,1,1,0,1,0,1,0,1,0,1,1
+test/intermediate_algebra/1467.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/number_theory/1090.json,5,Number Theory,1,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/1082.json,3,Precalculus,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/101.json,3,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/counting_and_probability/199.json,2,Counting & Probability,0,0,0,0,0,0,1,0,0,0,0,0
+test/geometry/477.json,3,Geometry,0,1,0,0,0,1,1,0,0,1,0,0
+test/number_theory/239.json,1,Number Theory,1,1,1,1,0,1,1,1,1,1,1,0
+test/prealgebra/1203.json,5,Prealgebra,0,0,0,0,1,0,1,0,0,0,0,1
+test/intermediate_algebra/1365.json,3,Intermediate Algebra,0,0,0,0,0,1,0,1,0,0,0,0
+test/intermediate_algebra/1350.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/prealgebra/1128.json,5,Prealgebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/precalculus/356.json,3,Precalculus,0,0,0,0,0,1,0,0,0,0,0,0
+test/algebra/2779.json,5,Algebra,1,0,0,1,1,0,0,1,1,1,1,1
+test/intermediate_algebra/1930.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1981.json,4,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1232.json,3,Intermediate Algebra,0,0,0,0,0,0,0,1,1,1,0,0
+test/geometry/561.json,5,Geometry,0,0,0,0,0,0,0,0,0,0,0,0
+test/intermediate_algebra/1508.json,5,Intermediate Algebra,0,0,0,0,0,0,0,0,0,0,0,0
+test/geometry/615.json,4,Geometry,0,0,0,0,0,0,0,0,1,0,0,1

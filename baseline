@@ -1,0 +1,13 @@
+论文复现实验索引
+
+1. MI-Distillation · https://arxiv.org/abs/2608.29623
+   代码和结果位于 baseline_runs/mi-distillation/
+   MATH-500 全集，每组 4 轮。原始学生 31.15%，随机选样 28.85%，SeqLSS 28.65%。
+   缩小训练规模后未观察到论文报告的增益。
+
+2. ReCEval · https://aclanthology.org/2023.emnlp-main.622/
+   代码和结果位于 baseline_runs/receval/
+   EntailmentBank Task 2 测试集 340 条。使用替代模型与简化评分。
+   历史脚本的解析和评分存在偏差，结果仅供调试，不用于论文指标对比。
+
+复跑说明和指标定义见 baseline_runs/README.md。
