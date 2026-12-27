@@ -1,4 +1,10 @@
-# 两篇论文的复现记录
+# 论文基线复现记录
+
+本目录还包含可直接接入 HCOT 数据流程的数据筛选 baseline：
+
+- [DEITA](deita/) 复现 `complexity × quality` 排序和余弦相似度迭代去重。
+- [Superfiltering](superfiltering/) 复现弱模型 IFD 打分和高 IFD 选样。
+- [MoRSD](morsd/) 复现正确性过滤、推理多样性筛选和 rationale difficulty 选样。
 
 ## 图构建基线
 

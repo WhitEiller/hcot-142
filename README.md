@@ -33,3 +33,7 @@ OpenR1 从脚本同目录读取 `OpenR1-SFT-Math-20k-train.jsonl`。Math-CoT 从
 | [compute_superfilter_ifd_gpt2.py](03_score/compute_superfilter_ifd_gpt2.py) | 读取包含 `instruction`、`input`、`output` 的 JSON 对象数组，用 GPT-2 计算整条回答的 IFD 基线 |
 
 步骤必要性和基于 RSR 的局部可学习度已接入 DAG。[运行方法、输出字段和公式](03_score/README.md) 提供了使用示例。连贯性和综合排序尚未接入。
+
+## 4. 数据选择基线
+
+[`baseline_runs/`](baseline_runs/) 收录 MI-Distillation、ReCEval、DEITA、Superfiltering 和 MoRSD 的复现实验入口。DEITA 和 Superfiltering 可直接筛选已有候选数据，MoRSD 额外按教师正确性、推理多样性和学生模型的 rationale difficulty 选择蒸馏样本。
